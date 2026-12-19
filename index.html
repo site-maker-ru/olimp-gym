@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спортклуб «Олимп» — тренажёрный зал и секции</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top">
+        <div class="wrap top-row">
+            <a href="#" class="logo">СК <b>ОЛИМП</b></a>
+            <nav class="menu">
+                <a href="#prices">Цены и абонементы</a>
+                <a href="#sections">Секции</a>
+                <a href="#where">Адрес</a>
+            </nav>
+            <a href="tel:+79001234567" class="tel">+7 (900) 123-45-67</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="wrap hero-box">
+            <div>
+                <div class="place">Тренажёрный зал • Единоборства • Групповые</div>
+                <h1>Просторный спортзал без очередей к тренажёрам и навязанных годовых карт</h1>
+                <p>Можно ходить по разовым посещениям или взять абонемент на 1, 3 или 6 месяцев. В зале всегда дежурит тренер — покажет технику упражнений и поможет составить базовую программу бесплатно.</p>
+                <div class="btn-row">
+                    <a href="#prices" class="btn btn-red">Посчитать абонемент</a>
+                    <a href="https://t.me" target="_blank" class="btn btn-gray">Записаться на пробную (0 ₽)</a>
+                </div>
+            </div>
+            <div class="hours-card">
+                <h3>Режим работы и условия</h3>
+                <p><b>Будни:</b> с 07:30 до 22:30</p>
+                <p><b>Выходные:</b> с 09:00 до 21:00</p>
+                <p><b>Оснащение:</b> силовые рамы, гантели до 50 кг, кардио-линия, мешки для бокса, сауна в раздевалках.</p>
+                <p class="free-note">Первое пробное занятие — бесплатно по паспорту.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="prices" class="sec">
+        <div class="wrap">
+            <h2>Прайс-лист и калькулятор абонемента</h2>
+            <p class="sec-sub">Честные цены без скрытых сборов за выпуск браслета или заморозку</p>
+
+            <div class="price-box">
+                <div class="price-row">
+                    <div class="p-title">Разовое посещение<span class="p-note">Без ограничения по времени в течение дня</span></div>
+                    <div class="p-val">350 ₽</div>
+                </div>
+                <div class="price-row">
+                    <div class="p-title">Абонемент на 1 месяц (безлимит)<span class="p-note">Тренажёрный зал + сауна в любое время работы клуба</span></div>
+                    <div class="p-val">2 200 ₽</div>
+                </div>
+                <div class="price-row">
+                    <div class="p-title">Дневной абонемент (вход до 16:00)<span class="p-note">Отличный вариант для тех, кто тренируется утром или днём</span></div>
+                    <div class="p-val">1 600 ₽</div>
+                </div>
+                <div class="price-row">
+                    <div class="p-title">Блок из 8 персональных тренировок<span class="p-note">Занятия с тренером + контроль техники и питания</span></div>
+                    <div class="p-val">5 600 ₽</div>
+                </div>
+            </div>
+
+            <div class="calc-grid">
+                <div class="opts">
+                    <div class="opt-group">
+                        <b>Выберите срок карты:</b>
+                        <label><input type="radio" name="term" value="2200" checked> 1 месяц безлимит — 2 200 ₽</label>
+                        <label><input type="radio" name="term" value="5800"> 3 месяца безлимит — 5 800 ₽ (экономия 800 ₽)</label>
+                        <label><input type="radio" name="term" value="10500"> 6 месяцев безлимит — 10 500 ₽ (экономия 2 700 ₽)</label>
+                    </div>
+                    <div class="opt-group border-top">
+                        <b>Дополнительно:</b>
+                        <label><input type="checkbox" id="coach"> Добавить 4 вводные тренировки с тренером (+2 800 ₽)</label>
+                        <label><input type="checkbox" id="student"> Я школьник или студент (скидка 15% на карту)</label>
+                    </div>
+                </div>
+
+                <div class="res-box">
+                    <div class="res-label">Стоимость вашей карты:</div>
+                    <div class="res-sum"><span id="gymTotal">2 200</span> ₽</div>
+                    <p class="res-hint">Оформить можно на ресепшене за 2 минуты или забронировать цену в мессенджере.</p>
+                    <a href="https://t.me" target="_blank" class="btn btn-red full">Забронировать цену</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sections" class="sec">
+        <div class="wrap">
+            <h2>Групповые секции</h2>
+            <p class="sec-sub">Выберите день недели, чтобы посмотреть расписание зала единоборств и фитнеса</p>
+
+            <div class="days-tabs">
+                <button class="tab active" data-day="all">Вся неделя</button>
+                <button class="tab" data-day="mwf">Пн / Ср / Пт</button>
+                <button class="tab" data-day="tts">Вт / Чт / Сб</button>
+            </div>
+
+            <div class="sched-list">
+                <div class="sched-item" data-day="mwf">
+                    <b>Пн, Ср, Пт — 18:00</b>
+                    <span>Бокс и постановка удара (взрослая группа)</span>
+                    <span class="coach">Тренер: Илья Ковалёв</span>
+                </div>
+                <div class="sched-item" data-day="tts">
+                    <b>Вт, Чт — 18:30</b>
+                    <span>Фитнес-микс и растяжка (для девушек)</span>
+                    <span class="coach">Тренер: Мария Белова</span>
+                </div>
+                <div class="sched-item" data-day="mwf">
+                    <b>Пн, Ср, Пт — 19:30</b>
+                    <span>Круговая силовая тренировка (ОФП)</span>
+                    <span class="coach">Тренер: Артём Громов</span>
+                </div>
+                <div class="sched-item" data-day="tts">
+                    <b>Вт, Чт, Сб — 17:00</b>
+                    <span>Рукопашный бой / Самооборона</span>
+                    <span class="coach">Тренер: Илья Ковалёв</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="where" class="wrap foot-cta">
+        <div>
+            <h2>Где находимся</h2>
+            <p class="addr">ул. Спортивная, 18 (вход со двора, цокольный этаж, вывеска «СК ОЛИМП»)</p>
+            <p class="park">Своя парковка перед входом • Бесплатная питьевая вода в зале</p>
+        </div>
+        <div class="mess">
+            <a href="https://t.me" target="_blank" class="btn btn-tg">Написать в Telegram</a>
+            <a href="https://wa.me" target="_blank" class="btn btn-wa">Написать в WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap foot-row">
+            <span>Спортклуб «ОЛИМП»</span>
+            <span>Ежедневно с 07:30 до 22:30</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
